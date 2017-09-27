@@ -1,4 +1,4 @@
-## Practice 1
+
 Just run [Benchmarks.java](https://github.com/ilgarsh/ConcurrencyPolytech/blob/master/src/practic1/Benchmarks.java)!
 
 Hardware: Intel Core i7-2640M 2.80GHz, 8GB.
