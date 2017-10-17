@@ -1,3 +1,4 @@
+Task: [Practik1.pdf](https://github.com/ilgarsh/ConcurrencyPolytech/blob/master/labs/Practik1.pdf)
 
 Just run [Benchmarks.java](https://github.com/ilgarsh/ConcurrencyPolytech/blob/master/src/practic1/Benchmarks.java)!
 
